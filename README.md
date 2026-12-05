@@ -1,3 +1,6 @@
+### Architecture Diagram
+https://link.excalidraw.com/l/AyLwrHVr1Ik/6h8irVSMlM9
+
 ### Install SessionManager Plugin on your laptop
 ```
 https://docs.aws.amazon.com/systems-manager/latest/userguide/install-plugin-macos-overview.html
